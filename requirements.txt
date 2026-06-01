@@ -1,0 +1,10 @@
+chromadb
+lxml
+pandas
+pyarrow
+rank-bm25
+requests
+rouge-score
+sentence-transformers
+torch
+transformers

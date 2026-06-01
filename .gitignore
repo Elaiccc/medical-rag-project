@@ -1,0 +1,48 @@
+# macOS and editor noise
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Local model/data caches
+.cache/
+models/
+model_cache/
+
+# Local Chroma test database
+chroma_db/
+
+# Project data: raw PMC XML, large derived tables, indexes, caches, and outputs.
+# Keep only small reference answers used by evaluation examples.
+data/*
+!data/pmc/
+data/pmc/*
+!data/pmc/reference_answers/
+!data/pmc/reference_answers/*.txt
+
+# Common generated output names if scripts are run outside data/pmc.
+output*/
+*_output/
+*_outputs/
+generation_cache/
+bm25_index/
+chroma_index*/
+*.sqlite3
+*.parquet
+*.pkl
